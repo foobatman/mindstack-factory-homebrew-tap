@@ -1,15 +1,16 @@
 # Homebrew tap for the Mindstack factory runner
 
-The formula for [mindstack-factory-runner](https://github.com/foobatman/mindstack-factory-runner),
+Formulas for [mindstack-factory-runner](https://github.com/foobatman/mindstack-factory-runner),
 which runs Claude Code tasks in disposable microVMs on your Mac.
 
 ```sh
-brew install foobatman/tap/factory-runner
+brew install foobatman/tap/factory-runner          # the stable release
+brew install foobatman/tap/factory-runner-latest   # or every new build, for testing
 factory setup
 ```
 
-`factory-runner` appears here with the first release published after the tap is
-connected.
+Install one or the other: both provide the `factory` command.
+`factory-runner-latest` appears here with the first build published after the tap
+is connected, and `factory-runner` with the first stable release.
 
-The formula is written by that repository's release workflows; do not edit it by
-hand.
+The formulas are written by that repository's workflows; do not edit them by hand.
