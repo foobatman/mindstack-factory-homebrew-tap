@@ -3,9 +3,18 @@
 Formulas for [mindstack-factory-runner](https://github.com/foobatman/mindstack-factory-runner),
 which runs Claude Code tasks in disposable microVMs on your Mac.
 
+Add this tap once. Its address is needed because the repository name does not
+start with `homebrew-`.
+
 ```sh
-brew install foobatman/tap/factory-runner          # the stable release
-brew install foobatman/tap/factory-runner-latest   # or every new build, for testing
+brew tap foobatman/mindstack-factory https://github.com/foobatman/mindstack-factory-homebrew-tap
+```
+
+Then:
+
+```sh
+brew install foobatman/mindstack-factory/factory-runner          # the stable release
+brew install foobatman/mindstack-factory/factory-runner-latest   # or every new build, for testing
 factory setup
 ```
 
