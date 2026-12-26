@@ -7,6 +7,7 @@ Add this tap once. Its address is needed because the repository name does not
 start with `homebrew-`.
 
 ```sh
+brew tap foobatman/tap https://github.com/foobatman/mindstack-factory-homebrew-tap
 brew tap foobatman/mindstack-factory https://github.com/foobatman/mindstack-factory-homebrew-tap
 ```
 
