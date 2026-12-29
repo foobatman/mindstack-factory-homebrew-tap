@@ -1,9 +1,9 @@
 class FactoryRunnerLatest < Formula
   desc "Runs Claude Code tasks in disposable microVMs on your Mac"
   homepage "https://github.com/foobatman/mindstack-factory-runner"
-  url "https://github.com/foobatman/mindstack-factory-runner/releases/download/v0.1.2/factory-v0.1.2-darwin-arm64.tar.gz"
-  version "0.1.2"
-  sha256 "e627102adea95005138f3dcedf747027dbf0cb14bacc90471c426ecb67dfa926"
+  url "https://github.com/foobatman/mindstack-factory-runner/releases/download/v0.1.3/factory-v0.1.3-darwin-arm64.tar.gz"
+  version "0.1.3"
+  sha256 "a2723c1c74674c9672605086c63ce128a93d42f726179bbd904de9e6d02ca490"
   license "Apache-2.0"
 
   depends_on arch: :arm64
